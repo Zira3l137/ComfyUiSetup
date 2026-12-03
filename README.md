@@ -37,6 +37,8 @@ Every workflow has the same layout: notes on the far left, then the settings in 
 - **Detail - Klein (manual mask)**: right-click the image > *Open in MaskEditor*, paint what to redo. Each painted blob is cropped with context, enlarged to ~1 MP, repainted by Klein (denoise 0.4) and pasted back with a soft edge. *Reference 1* (`<ref_image_0>`) keeps faces/objects close to your reference; bypass it (Ctrl+B) if you have none.
 - **Detail - Klein (auto detect)**: same, but SAM3 finds the regions from words: `face:4`, `face:2, hand:4`. *Detected mask* shows what it found.
 
+**Optional LoRA:** Put a diffusion-model LoRA compatible with FLUX 3 Klein or Qwen-Image-2.1 in `ComfyUI/models/loras/`. In **Fine-tuning**, select **Optional LoRA**, press `Ctrl+B` to enable it, then choose the file and set its strength. Press `Ctrl+B` again to bypass it. In the creative upscale workflow, the LoRA applies to the Klein repaint pass.
+
 Outputs land in `ComfyUI/output/klein/`, `ComfyUI/output/qwen/`, `ComfyUI/output/upscale/` and `ComfyUI/output/detail/`.
 
 With 16 GB RAM, keep the upsampler/enhancer off unless you need it, and use one model family per session (or `free.nu` between them).

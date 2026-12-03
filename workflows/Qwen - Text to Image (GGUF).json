@@ -1,8 +1,8 @@
 {
  "id": "54bb395d-3e60-4c94-b525-85523901575b",
  "revision": 0,
- "last_node_id": 920,
- "last_link_id": 737,
+ "last_node_id": 921,
+ "last_link_id": 738,
  "nodes": [
   {
    "id": 13,
@@ -322,7 +322,7 @@
      "name": "MODEL",
      "type": "MODEL",
      "links": [
-      724
+      738
      ]
     }
    ],
@@ -1591,6 +1591,47 @@
    "widgets_values_named": {
     "value": ""
    }
+  },
+  {
+   "id": 921,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    -560,
+    1422
+   ],
+   "size": [
+    460,
+    82
+   ],
+   "flags": {},
+   "order": 26,
+   "mode": 4,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 738
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      724
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core"
+   },
+   "widgets_values": [
+    "",
+    1.0
+   ],
+   "title": "Optional LoRA (Ctrl+B to toggle)"
   }
  ],
  "links": [
@@ -1668,7 +1709,7 @@
   ],
   [
    724,
-   901,
+   921,
    0,
    913,
    0,
@@ -1785,6 +1826,14 @@
    908,
    15,
    "BOOLEAN"
+  ],
+  [
+   738,
+   901,
+   0,
+   921,
+   0,
+   "MODEL"
   ]
  ],
  "floatingLinks": null,
@@ -1808,7 +1857,7 @@
     -580,
     836,
     500,
-    586
+    716
    ],
    "color": "#444",
    "flags": {}

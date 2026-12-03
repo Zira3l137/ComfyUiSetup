@@ -1,8 +1,8 @@
 {
  "id": "klein-creative-upscale",
  "revision": 0,
- "last_node_id": 43,
- "last_link_id": 58,
+ "last_node_id": 44,
+ "last_link_id": 59,
  "nodes": [
   {
    "id": 1,
@@ -45,7 +45,7 @@
      "type": "MODEL",
      "slot_index": 0,
      "links": [
-      10
+      59
      ]
     }
    ],
@@ -2474,6 +2474,47 @@
     "value": 512,
     "control_after_generate": "fixed"
    }
+  },
+  {
+   "id": 44,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    -560,
+    1308
+   ],
+   "size": [
+    460,
+    82
+   ],
+   "flags": {},
+   "order": 42,
+   "mode": 4,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 59
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core"
+   },
+   "widgets_values": [
+    "",
+    1.0
+   ],
+   "title": "Optional LoRA (Ctrl+B to toggle)"
   }
  ],
  "links": [
@@ -2503,7 +2544,7 @@
   ],
   [
    10,
-   1,
+   44,
    0,
    10,
    0,
@@ -2916,6 +2957,14 @@
    9,
    5,
    "IMAGE"
+  ],
+  [
+   59,
+   1,
+   0,
+   44,
+   0,
+   "MODEL"
   ]
  ],
  "floatingLinks": null,
@@ -2939,7 +2988,7 @@
     -580,
     988,
     500,
-    320
+    450
    ],
    "color": "#444",
    "flags": {}

@@ -1,8 +1,8 @@
 {
  "id": "0ae2b50b-b07a-4465-bb7c-d8fe58e8e0ac",
  "revision": 0,
- "last_node_id": 58,
- "last_link_id": 77,
+ "last_node_id": 59,
+ "last_link_id": 78,
  "nodes": [
   {
    "id": 1,
@@ -45,7 +45,7 @@
      "type": "MODEL",
      "slot_index": 0,
      "links": [
-      1
+      78
      ]
     }
    ],
@@ -1814,12 +1814,53 @@
     "value": 16,
     "control_after_generate": "fixed"
    }
+  },
+  {
+   "id": 59,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    -560,
+    788
+   ],
+   "size": [
+    460,
+    82
+   ],
+   "flags": {},
+   "order": 29,
+   "mode": 4,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 78
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core"
+   },
+   "widgets_values": [
+    "",
+    1.0
+   ],
+   "title": "Optional LoRA (Ctrl+B to toggle)"
   }
  ],
  "links": [
   [
    1,
-   1,
+   59,
    0,
    7,
    0,
@@ -2072,6 +2113,14 @@
    50,
    1,
    "IMAGE"
+  ],
+  [
+   78,
+   1,
+   0,
+   59,
+   0,
+   "MODEL"
   ]
  ],
  "floatingLinks": null,
@@ -2095,7 +2144,7 @@
     -580,
     598,
     500,
-    190
+    320
    ],
    "color": "#444",
    "flags": {}

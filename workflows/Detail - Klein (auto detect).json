@@ -1,8 +1,8 @@
 {
  "id": "klein-detail-auto",
  "revision": 0,
- "last_node_id": 48,
- "last_link_id": 40,
+ "last_node_id": 49,
+ "last_link_id": 41,
  "nodes": [
   {
    "id": 30,
@@ -585,7 +585,7 @@
      "type": "MODEL",
      "slot_index": 0,
      "links": [
-      16
+      41
      ]
     }
    ],
@@ -1735,6 +1735,47 @@
    "widgets_values": [],
    "widgets_values_named": {},
    "title": "Detected mask"
+  },
+  {
+   "id": 49,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    -560,
+    2015
+   ],
+   "size": [
+    460,
+    82
+   ],
+   "flags": {},
+   "order": 35,
+   "mode": 4,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 41
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core"
+   },
+   "widgets_values": [
+    "",
+    1.0
+   ],
+   "title": "Optional LoRA (Ctrl+B to toggle)"
   }
  ],
  "links": [
@@ -1860,7 +1901,7 @@
   ],
   [
    16,
-   1,
+   49,
    0,
    12,
    2,
@@ -2057,6 +2098,14 @@
    23,
    0,
    "MASK"
+  ],
+  [
+   41,
+   1,
+   0,
+   49,
+   0,
+   "MODEL"
   ]
  ],
  "groups": [
@@ -2080,7 +2129,7 @@
     -580,
     830,
     500,
-    1185
+    1315
    ],
    "color": "#444",
    "font_size": 24,
