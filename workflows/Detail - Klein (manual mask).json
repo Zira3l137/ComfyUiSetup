@@ -8,8 +8,8 @@
    "id": 30,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    60
+    22,
+    64
    ],
    "size": [
     460,
@@ -48,8 +48,8 @@
    "id": 32,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    310
+    22,
+    306
    ],
    "size": [
     460,
@@ -88,8 +88,8 @@
    "id": 33,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    435
+    22,
+    430
    ],
    "size": [
     460,
@@ -128,8 +128,8 @@
    "id": 40,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    640
+    22,
+    626
    ],
    "size": [
     460,
@@ -168,8 +168,8 @@
    "id": 41,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    765
+    22,
+    750
    ],
    "size": [
     460,
@@ -208,8 +208,8 @@
    "id": 42,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    890
+    22,
+    874
    ],
    "size": [
     460,
@@ -248,8 +248,8 @@
    "id": 43,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1015
+    22,
+    998
    ],
    "size": [
     460,
@@ -288,8 +288,8 @@
    "id": 44,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1140
+    22,
+    1122
    ],
    "size": [
     460,
@@ -328,8 +328,8 @@
    "id": 45,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1265
+    22,
+    1246
    ],
    "size": [
     460,
@@ -368,8 +368,8 @@
    "id": 46,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1390
+    22,
+    1370
    ],
    "size": [
     460,
@@ -408,8 +408,8 @@
    "id": 47,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1515
+    22,
+    1494
    ],
    "size": [
     460,
@@ -448,8 +448,8 @@
    "id": 48,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    1640
+    22,
+    1618
    ],
    "size": [
     460,
@@ -488,8 +488,8 @@
    "id": 1,
    "type": "UNETLoader",
    "pos": [
-    0,
-    0
+    1006,
+    358
    ],
    "size": [
     440,
@@ -532,8 +532,8 @@
    "id": 2,
    "type": "CLIPLoader",
    "pos": [
-    0,
-    140
+    1006,
+    614
    ],
    "size": [
     440,
@@ -579,8 +579,8 @@
    "id": 3,
    "type": "VAELoader",
    "pos": [
-    0,
-    310
+    1006,
+    776
    ],
    "size": [
     440,
@@ -622,12 +622,12 @@
    "id": 4,
    "type": "LoadImage",
    "pos": [
-    0,
-    440
+    554,
+    64
    ],
    "size": [
-    360,
-    480
+    380,
+    410
    ],
    "flags": {},
    "order": 15,
@@ -667,12 +667,12 @@
    "id": 7,
    "type": "LoadImage",
    "pos": [
-    480,
-    260
+    554,
+    516
    ],
    "size": [
-    300,
-    340
+    380,
+    280
    ],
    "flags": {},
    "order": 16,
@@ -709,12 +709,12 @@
    "id": 8,
    "type": "LoadImage",
    "pos": [
-    800,
-    260
+    554,
+    838
    ],
    "size": [
-    300,
-    340
+    380,
+    280
    ],
    "flags": {},
    "order": 17,
@@ -751,12 +751,12 @@
    "id": 9,
    "type": "CLIPTextEncode",
    "pos": [
-    480,
-    0
+    1490,
+    358
    ],
    "size": [
-    620,
-    220
+    405,
+    168
    ],
    "flags": {},
    "order": 18,
@@ -802,8 +802,8 @@
    "id": 10,
    "type": "ConditioningZeroOut",
    "pos": [
-    1140,
-    220
+    1490,
+    568
    ],
    "size": [
     230,
@@ -839,8 +839,8 @@
    "id": 11,
    "type": "ReferenceMultiLatent",
    "pos": [
-    1140,
-    0
+    1490,
+    660
    ],
    "size": [
     280,
@@ -927,8 +927,8 @@
    "id": 5,
    "type": "GrowMask",
    "pos": [
-    480,
-    660
+    1006,
+    64
    ],
    "size": [
     280,
@@ -979,8 +979,8 @@
    "id": 6,
    "type": "MaskToSEGS",
    "pos": [
-    480,
-    780
+    1330,
+    64
    ],
    "size": [
     280,
@@ -1045,8 +1045,8 @@
    "id": 12,
    "type": "DetailerForEachDebug",
    "pos": [
-    1460,
-    0
+    1967,
+    64
    ],
    "size": [
     360,
@@ -1258,12 +1258,12 @@
    "id": 13,
    "type": "SaveImage",
    "pos": [
-    1860,
-    0
+    2399,
+    64
    ],
    "size": [
-    440,
-    460
+    420,
+    410
    ],
    "flags": {},
    "order": 24,
@@ -1297,12 +1297,12 @@
    "id": 14,
    "type": "ImageCompare",
    "pos": [
-    1860,
-    500
+    2399,
+    516
    ],
    "size": [
-    460,
-    460
+    420,
+    410
    ],
    "flags": {},
    "order": 25,
@@ -1333,12 +1333,12 @@
    "id": 15,
    "type": "PreviewImage",
    "pos": [
-    2360,
-    0
+    1967,
+    958
    ],
    "size": [
-    320,
-    320
+    360,
+    250
    ],
    "flags": {},
    "order": 26,
@@ -1369,12 +1369,12 @@
    "id": 16,
    "type": "PreviewImage",
    "pos": [
-    2360,
-    360
+    1967,
+    1250
    ],
    "size": [
-    320,
-    320
+    360,
+    250
    ],
    "flags": {},
    "order": 27,
@@ -1405,12 +1405,12 @@
    "id": 17,
    "type": "MarkdownNote",
    "pos": [
-    1460,
-    1010
+    554,
+    1232
    ],
    "size": [
-    560,
-    480
+    590,
+    465
    ],
    "flags": {},
    "order": 28,
@@ -1419,7 +1419,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "**Detail, manual mask (FLUX 3 Klein)** - ADetailer-style \"inpaint only masked\"\n\n1. Load the image in **Image to fix**, right-click it > **Open in MaskEditor**, paint over what you want redone (a face, a hand, a sword hilt) and **Save**.\n2. Separate painted blobs become separate regions. A painted outline is filled in.\n3. Describe the region in **Prompt** if the default doesn't fit (\"a steel sword hilt wrapped in leather\").\n\n**All settings are in the two groups on the left** (Main settings, Fine-tuning); the titles say what each does. The nodes they feed show the same values greyed out, nothing to change there.\n- **Strength**: 0.3 keeps nearly everything, **0.4 default**, 0.5-0.6 redraws more (fixes broken hands/faces, may drift from the reference).\n- **Work size**: each region (with its context) is enlarged so its short side is 1024 px, long side capped at 1536. Klein's sweet spot is about 1 MP; lower it to go faster.\n- **Seam blur / Repaint edge falloff**: raise them if you see a visible border around a region.\n- Separate regions are done one after another; each uses seed + 1.\n\n**References**: *Reference 1* is fed to Klein for every region, so a face stays the face in the reference. The prompt refers to it as `<ref_image_0>` (and `<ref_image_1>` for Reference 2). No reference? Bypass Reference 1 (Ctrl+B) and drop the sentence with `<ref_image_0>` from the prompt.\n\n*Regions before/after* show each crop; *Before / after* the whole image. Output: `output/detail/`. Transparency is not kept.\n"
+    "**Detail, manual mask (FLUX 3 Klein)** - ADetailer-style \"inpaint only masked\"\n\n1. Load the image in **Image to fix**, right-click it > **Open in MaskEditor**, paint over what you want redone (a face, a hand, a sword hilt) and **Save**.\n2. Separate painted blobs become separate regions. A painted outline is filled in.\n3. Describe the region in **Prompt** if the default doesn't fit (\"a steel sword hilt wrapped in leather\").\n\n**Run settings are in the two groups on the left** (Main settings, Fine-tuning); the titles say what each does. The nodes they feed show the same values greyed out, nothing to change there.\n- **Strength**: 0.3 keeps nearly everything, **0.4 default**, 0.5-0.6 redraws more (fixes broken hands/faces, may drift from the reference).\n- **Work size**: each region (with its context) is enlarged so its short side is 1024 px, long side capped at 1536. Klein's sweet spot is about 1 MP; lower it to go faster.\n- **Seam blur / Repaint edge falloff**: raise them if you see a visible border around a region.\n- Separate regions are done one after another; each uses seed + 1.\n\n**References**: *Reference 1* is fed to Klein for every region, so a face stays the face in the reference. The prompt refers to it as `<ref_image_0>` (and `<ref_image_1>` for Reference 2). No reference? Bypass Reference 1 (Ctrl+B) and drop the sentence with `<ref_image_0>` from the prompt.\n\n*Regions before/after* show each crop; *Before / after* the whole image. Output: `output/detail/`. Transparency is not kept.\n"
    ],
    "inputs": [],
    "outputs": [],
@@ -1429,11 +1429,11 @@
    "id": 49,
    "type": "LoraLoaderModelOnly",
    "pos": [
-    -560,
-    1765
+    1006,
+    490
    ],
    "size": [
-    460,
+    440,
     82
    ],
    "flags": {},
@@ -1746,10 +1746,10 @@
    "id": 1,
    "title": "Main settings",
    "bounding": [
-    -580,
     0,
-    500,
-    540
+    0,
+    504,
+    534
    ],
    "color": "#3f789e",
    "font_size": 24,
@@ -1759,23 +1759,107 @@
    "id": 2,
    "title": "Fine-tuning",
    "bounding": [
-    -580,
-    580,
-    500,
-    1315
+    0,
+    562,
+    504,
+    1160
    ],
-   "color": "#444",
+   "color": "#555b65",
    "font_size": 24,
    "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "Image and references",
+   "flags": {},
+   "bounding": [
+    532,
+    0,
+    424,
+    1140
+   ],
+   "color": "#397c79"
+  },
+  {
+   "id": 4,
+   "title": "Mask to regions",
+   "flags": {},
+   "bounding": [
+    984,
+    0,
+    648,
+    266
+   ],
+   "color": "#997050"
+  },
+  {
+   "id": 5,
+   "title": "Klein models and conditioning",
+   "flags": {},
+   "bounding": [
+    984,
+    294,
+    933,
+    578
+   ],
+   "color": "#766297"
+  },
+  {
+   "id": 6,
+   "title": "Repaint regions",
+   "flags": {},
+   "bounding": [
+    1945,
+    0,
+    404,
+    866
+   ],
+   "color": "#3e6584"
+  },
+  {
+   "id": 7,
+   "title": "Region previews",
+   "flags": {},
+   "bounding": [
+    1945,
+    894,
+    404,
+    628
+   ],
+   "color": "#49745c"
+  },
+  {
+   "id": 8,
+   "title": "Save and compare",
+   "flags": {},
+   "bounding": [
+    2377,
+    0,
+    464,
+    948
+   ],
+   "color": "#49745c"
+  },
+  {
+   "id": 9,
+   "title": "Notes",
+   "flags": {},
+   "bounding": [
+    532,
+    1168,
+    634,
+    551
+   ],
+   "color": "#585d6a"
   }
  ],
  "config": {},
  "extra": {
   "ds": {
-   "scale": 0.6,
+   "scale": 0.54,
    "offset": [
-    400,
-    300
+    144,
+    112
    ]
   }
  },

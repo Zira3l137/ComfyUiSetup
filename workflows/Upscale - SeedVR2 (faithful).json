@@ -8,11 +8,11 @@
    "id": 1,
    "type": "LoadImage",
    "pos": [
-    0,
-    176
+    554,
+    64
    ],
    "size": [
-    360,
+    370,
     390
    ],
    "flags": {},
@@ -76,12 +76,12 @@
    "id": 9,
    "type": "SaveImage",
    "pos": [
-    3200,
-    0
+    2358,
+    64
    ],
    "size": [
-    380,
-    430
+    430,
+    420
    ],
    "flags": {},
    "order": 17,
@@ -129,12 +129,12 @@
    "id": 65,
    "type": "ImageCompare",
    "pos": [
-    3650,
-    0
+    2358,
+    526
    ],
    "size": [
-    450,
-    430
+    430,
+    420
    ],
    "flags": {},
    "order": 18,
@@ -177,12 +177,12 @@
    "id": 72,
    "type": "MarkdownNote",
    "pos": [
-    -1120,
-    336
+    1073,
+    627
    ],
    "size": [
-    500,
-    730
+    545,
+    490
    ],
    "flags": {},
    "order": 1,
@@ -204,11 +204,11 @@
    "id": 900,
    "type": "MarkdownNote",
    "pos": [
-    -1060,
-    0
+    554,
+    627
    ],
    "size": [
-    440,
+    475,
     280
    ],
    "flags": {},
@@ -219,10 +219,10 @@
    "title": "Tailored for this setup",
    "properties": {},
    "widgets_values": [
-    "**Upscale, SeedVR2 3B (faithful)**\n\nRestores detail at the new size while keeping the image as it is: photos, renders, textures.\n\n**All settings are in the groups on the left** (Main settings, Fine-tuning); each title says what it does. The nodes they feed show the same values greyed out: nothing to change there.\n\n- **Scale factor**: 2 by default. 4 works but a 1 MP input becomes 16 MP (slow).\n- **Colour match**: lab = closest to the original colours; try wavelet if colours look flat.\n- **Model**: 7b only if the installer fetched it (`--seedvr2-7b`). Heavier on 16 GB RAM.\n- Alpha is preserved. Output: `output/upscale/`"
+    "**Upscale, SeedVR2 3B (faithful)**\n\nRestores detail at the new size while keeping the image as it is: photos, renders, textures.\n\n**Run settings are in the groups on the left** (Main settings, Fine-tuning); each title says what it does. The nodes they feed show the same values greyed out: nothing to change there.\n\n- **Scale factor**: 2 by default. 4 works but a 1 MP input becomes 16 MP (slow).\n- **Colour match**: lab = closest to the original colours; try wavelet if colours look flat.\n- **Model**: 7b only if the installer fetched it (`--seedvr2-7b`). Heavier on 16 GB RAM.\n- Alpha is preserved. Output: `output/upscale/`"
    ],
    "widgets_values_named": {
-    "text": "**Upscale, SeedVR2 3B (faithful)**\n\nRestores detail at the new size while keeping the image as it is: photos, renders, textures.\n\n**All settings are in the groups on the left** (Main settings, Fine-tuning); each title says what it does. The nodes they feed show the same values greyed out: nothing to change there.\n\n- **Scale factor**: 2 by default. 4 works but a 1 MP input becomes 16 MP (slow).\n- **Colour match**: lab = closest to the original colours; try wavelet if colours look flat.\n- **Model**: 7b only if the installer fetched it (`--seedvr2-7b`). Heavier on 16 GB RAM.\n- Alpha is preserved. Output: `output/upscale/`"
+    "text": "**Upscale, SeedVR2 3B (faithful)**\n\nRestores detail at the new size while keeping the image as it is: photos, renders, textures.\n\n**Run settings are in the groups on the left** (Main settings, Fine-tuning); each title says what it does. The nodes they feed show the same values greyed out: nothing to change there.\n\n- **Scale factor**: 2 by default. 4 works but a 1 MP input becomes 16 MP (slow).\n- **Colour match**: lab = closest to the original colours; try wavelet if colours look flat.\n- **Model**: 7b only if the installer fetched it (`--seedvr2-7b`). Heavier on 16 GB RAM.\n- Alpha is preserved. Output: `output/upscale/`"
    },
    "color": "#432",
    "bgcolor": "#653"
@@ -231,12 +231,12 @@
    "id": 901,
    "type": "VAEEncodeTiled",
    "pos": [
-    1460,
-    0
+    1348,
+    338
    ],
    "size": [
     270,
-    230
+    175
    ],
    "flags": {},
    "order": 12,
@@ -325,8 +325,8 @@
    "id": 902,
    "type": "JoinImageWithAlpha",
    "pos": [
-    430,
-    0
+    996,
+    64
    ],
    "size": [
     280,
@@ -369,8 +369,8 @@
    "id": 903,
    "type": "VAELoader",
    "pos": [
-    0,
-    632
+    1348,
+    216
    ],
    "size": [
     270,
@@ -424,8 +424,8 @@
    "id": 904,
    "type": "UNETLoader",
    "pos": [
-    0,
-    0
+    1348,
+    64
    ],
    "size": [
     270,
@@ -491,12 +491,12 @@
    "id": 905,
    "type": "KSampler",
    "pos": [
-    2140,
-    0
+    1662,
+    186
    ],
    "size": [
     270,
-    320
+    275
    ],
    "flags": {},
    "order": 14,
@@ -619,12 +619,12 @@
    "id": 906,
    "type": "VAEDecodeTiled",
    "pos": [
-    2480,
-    0
+    1976,
+    64
    ],
    "size": [
     270,
-    230
+    175
    ],
    "flags": {},
    "order": 15,
@@ -712,8 +712,8 @@
    "id": 907,
    "type": "ResizeImageMaskNode",
    "pos": [
-    780,
-    0
+    996,
+    186
    ],
    "size": [
     270,
@@ -788,8 +788,8 @@
    "id": 908,
    "type": "SeedVR2Preprocess",
    "pos": [
-    1120,
-    0
+    996,
+    334
    ],
    "size": [
     270,
@@ -826,8 +826,8 @@
    "id": 909,
    "type": "SeedVR2PostProcessing",
    "pos": [
-    2820,
-    0
+    1976,
+    281
    ],
    "size": [
     310,
@@ -885,8 +885,8 @@
    "id": 910,
    "type": "SeedVR2Conditioning",
    "pos": [
-    1800,
-    0
+    1662,
+    64
    ],
    "size": [
     270,
@@ -938,8 +938,8 @@
    "id": 911,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    60
+    22,
+    64
    ],
    "size": [
     460,
@@ -978,8 +978,8 @@
    "id": 912,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    190
+    22,
+    188
    ],
    "size": [
     460,
@@ -1020,8 +1020,8 @@
    "id": 913,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    344
+    22,
+    336
    ],
    "size": [
     460,
@@ -1062,8 +1062,8 @@
    "id": 914,
    "type": "PrimitiveNode",
    "pos": [
-    -560,
-    588
+    22,
+    556
    ],
    "size": [
     460,
@@ -1300,10 +1300,10 @@
    "id": 1,
    "title": "Main settings",
    "bounding": [
-    -580,
     0,
-    500,
-    498
+    0,
+    504,
+    464
    ],
    "color": "#3f789e",
    "flags": {}
@@ -1312,23 +1312,83 @@
    "id": 2,
    "title": "Fine-tuning",
    "bounding": [
-    -580,
-    528,
-    500,
-    190
+    0,
+    492,
+    504,
+    168
    ],
-   "color": "#444",
+   "color": "#555b65",
    "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "Image input",
+   "flags": {},
+   "bounding": [
+    532,
+    0,
+    414,
+    476
+   ],
+   "color": "#397c79"
+  },
+  {
+   "id": 4,
+   "title": "Resize and prepare",
+   "flags": {},
+   "bounding": [
+    974,
+    0,
+    324,
+    416
+   ],
+   "color": "#3e6584"
+  },
+  {
+   "id": 5,
+   "title": "SeedVR2 restore",
+   "flags": {},
+   "bounding": [
+    1326,
+    0,
+    982,
+    535
+   ],
+   "color": "#766297"
+  },
+  {
+   "id": 6,
+   "title": "Save and compare",
+   "flags": {},
+   "bounding": [
+    2336,
+    0,
+    474,
+    968
+   ],
+   "color": "#49745c"
+  },
+  {
+   "id": 7,
+   "title": "Notes",
+   "flags": {},
+   "bounding": [
+    532,
+    563,
+    1108,
+    576
+   ],
+   "color": "#585d6a"
   }
  ],
  "definitions": null,
  "config": {},
  "extra": {
   "ds": {
-   "scale": 0.55,
+   "scale": 0.54,
    "offset": [
-    700,
-    200
+    144,
+    112
    ]
   },
   "frontendVersion": "1.45.21",

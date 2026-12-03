@@ -23,7 +23,7 @@
 
 ## Workflows (ComfyUI sidebar > Workflows > tailored)
 
-Every workflow has the same layout: notes on the far left, then the settings in two groups, **Main settings** and **Fine-tuning** (each node's title says what it does and what's sensible), then the pipeline left to right. The nodes those settings feed show the values greyed out; nothing needs changing there. No subgraphs: everything is visible.
+Start with **Main settings** and **Fine-tuning** on the left. The canvas groups image inputs, prompt processing, models, and outputs by stage. Usage and model notes are in **Notes** below the pipeline.
 
 - **Klein - Text to Image**: distilled INT8, 16 steps (template values). Prompt upsampler off by default.
 - **Klein - Edit (multi-reference)**: write the instruction in *Prompt* (`<ref_image_0>`, `<obj_1>` for boxes). *Reference 2* is bypassed; Ctrl+B enables it. Prompt upsampler off by default.
@@ -37,7 +37,7 @@ Every workflow has the same layout: notes on the far left, then the settings in 
 - **Detail - Klein (manual mask)**: right-click the image > *Open in MaskEditor*, paint what to redo. Each painted blob is cropped with context, enlarged to ~1 MP, repainted by Klein (denoise 0.4) and pasted back with a soft edge. *Reference 1* (`<ref_image_0>`) keeps faces/objects close to your reference; bypass it (Ctrl+B) if you have none.
 - **Detail - Klein (auto detect)**: same, but SAM3 finds the regions from words: `face:4`, `face:2, hand:4`. *Detected mask* shows what it found.
 
-**Optional LoRA:** Put a diffusion-model LoRA compatible with FLUX 3 Klein or Qwen-Image-2.1 in `ComfyUI/models/loras/`. In **Fine-tuning**, select **Optional LoRA**, press `Ctrl+B` to enable it, then choose the file and set its strength. Press `Ctrl+B` again to bypass it. In the creative upscale workflow, the LoRA applies to the Klein repaint pass.
+**Optional LoRA** sits beside the diffusion model loader in **Klein models and conditioning** or **Qwen models and conditioning**. Put a compatible LoRA in `ComfyUI/models/loras/`, select **Optional LoRA**, and press `Ctrl+B` to enable it. Choose the file and set its strength. Press `Ctrl+B` again to bypass it. In the creative upscale workflow, the LoRA applies to the Klein repaint pass.
 
 Outputs land in `ComfyUI/output/klein/`, `ComfyUI/output/qwen/`, `ComfyUI/output/upscale/` and `ComfyUI/output/detail/`.
 
